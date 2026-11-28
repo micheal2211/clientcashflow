@@ -1,0 +1,13 @@
+*
+!private/
+!public/
+!.gitignore
+
+# Local SQLite databases and backups
+/database/*.sqlite
+/database/*.sqlite3
+*.sqlite
+*.sqlite3
+
+# Local database backups
+*.sqlite-backup
