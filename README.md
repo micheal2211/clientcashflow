@@ -15,7 +15,13 @@ ClientFlow is a web-based CRM designed to bring customer management, lead tracki
 
 
 ClientFlow helps businesses organize their customer relationships, monitor sales opportunities, manage daily activities, and coordinate team members from a centralized dashboard.
+ 
 
+## Application Preview
+
+### Dashboard
+
+![ClientFlow Dashboard](screenshots/dashboard.png)
 
 
 \## Features
